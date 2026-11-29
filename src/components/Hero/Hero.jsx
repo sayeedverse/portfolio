@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Download, Mail, Clock } from 'lucide-react';
 import { personal } from '../../data/portfolio.js';
-import { GithubIcon, LinkedinIcon } from '../icons.jsx';
 
 // Deterministic neural-network node layout spread across the full hero
 // background (pure SVG, subtle background layer only — no label, no band).
@@ -105,18 +104,6 @@ function Hero() {
               Resume coming soon — the PDF will be added here once it&apos;s ready.
             </p>
           )}
-
-          <div className="hero__social">
-            <a href={personal.github} target="_blank" rel="noreferrer" aria-label="Sayeed Anwar on GitHub">
-              <GithubIcon size={19} />
-            </a>
-            <a href={personal.linkedin} target="_blank" rel="noreferrer" aria-label="Sayeed Anwar on LinkedIn">
-              <LinkedinIcon size={19} />
-            </a>
-            <a href={`mailto:${personal.email}`} aria-label="Email Sayeed Anwar">
-              <Mail size={19} />
-            </a>
-          </div>
         </motion.div>
       </div>
     </section>

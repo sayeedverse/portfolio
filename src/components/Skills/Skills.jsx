@@ -19,7 +19,7 @@ const profiles = [
   {
     name: 'Codolio',
     handle: '@Sayeedcodoliyo',
-    description: 'Coding practice, contests & progress',
+    description: 'Problem-solving practice & coding journey',
     url: personal.codolio,
     tint: 'codolio',
     label: "Sayeed Anwar's Codolio profile (opens in a new tab)",
@@ -107,7 +107,7 @@ function Skills() {
         >
           <h3>Coding Profile</h3>
           <p className="coding-profile__sub">
-            Where I practise, track my progress, and keep building consistency.
+            Platforms where I sharpen my problem-solving skills and contribute code.
           </p>
           <div className="profile-cards">
             {profiles.map((profile, i) => (

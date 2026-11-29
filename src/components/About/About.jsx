@@ -27,8 +27,12 @@ function About() {
             About
           </span>
           <h2 className="section-title" id="about-heading">
-            About <span className="grad">Me</span>
+            Getting to Know <span className="grad">Sayeed</span>
           </h2>
+          <p className="section-subtitle">
+            A second-year engineering student focused on artificial intelligence, machine
+            learning, and computer vision.
+          </p>
         </motion.div>
 
         <div className="about__grid">
@@ -77,10 +81,6 @@ function About() {
               </span>
               <p className="card__eyebrow">Academic Background</p>
               <h3>{personal.education.institution}</h3>
-              <p>
-                {personal.education.degree}. I&apos;m building a strong foundation in computer
-                science and AI &amp; ML, learning by building practical projects.
-              </p>
               <ul className="check-list">
                 {educationFacts.map((fact) => (
                   <li key={fact}>
@@ -89,8 +89,6 @@ function About() {
                   </li>
                 ))}
               </ul>
-              <hr className="divider" />
-              <p className="about-edu__foot">B.Tech · Computer Science &amp; Engineering (AI &amp; ML)</p>
             </motion.article>
           </div>
         </div>

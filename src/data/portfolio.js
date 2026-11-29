@@ -10,7 +10,7 @@ export const personal = {
   intro:
     "I'm a passionate AI & ML student exploring the possibilities of Artificial Intelligence, Machine Learning, and Computer Vision. I enjoy building practical solutions, strengthening my technical foundations, and turning innovative ideas into intelligent applications.",
   about:
-    'I am a passionate B.Tech CSE (AI & ML) student at Galgotias University, currently building VeriSight AI — a system that detects fake news, manipulated images, and deepfake videos.\n\nI love solving problems with code, learning how AI actually works, and turning ideas into things people can use. Always learning, always building.',
+    "I'm a second-year B.Tech CSE (AI & ML) student at Galgotias University, building intelligent systems with Python, Machine Learning, and Computer Vision.\n\nRight now I'm building VeriSight AI — a system that detects fake news and deepfakes. Always learning, always building.",
   education: {
     degree: 'B.Tech in Computer Science and Engineering (AI & ML)',
     institution: 'Galgotias University',

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, FolderGit2 } from 'lucide-react';
+import { FolderGit2 } from 'lucide-react';
 import { project } from '../../data/portfolio.js';
 import { GithubIcon } from '../icons.jsx';
 
@@ -17,7 +17,7 @@ function Projects() {
           <div className="section-head__main">
             <span className="pill">
               <FolderGit2 size={13} aria-hidden="true" />
-              Work
+              Projects
             </span>
             <h2 className="section-title" id="projects-heading">
               Featured <span className="grad">Projects</span>
@@ -55,7 +55,6 @@ function Projects() {
                 <li key={tech}>{tech}</li>
               ))}
             </ul>
-            <hr className="divider project-card__divider" />
             <a
               className="project-card__link"
               href={project.github}
@@ -64,7 +63,6 @@ function Projects() {
             >
               <GithubIcon size={18} />
               View on GitHub
-              <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>
         </motion.article>

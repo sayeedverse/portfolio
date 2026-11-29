@@ -32,7 +32,7 @@ function Contact() {
     if (!values.email.trim()) next.email = 'Please enter your email address.';
     else if (!EMAIL_RE.test(values.email.trim())) next.email = 'Please enter a valid email address.';
     if (!values.subject.trim()) next.subject = 'Please enter a subject.';
-    if (!values.message.trim()) next.message = 'Please write a message.';
+    if (!values.message.trim() || values.message.trim().length < 10) next.message = 'Please write a message (at least 10 characters).';
     setErrors(next);
     return Object.keys(next).length === 0;
   };
@@ -85,8 +85,8 @@ function Contact() {
             Have a Project or <span className="grad">Opportunity?</span>
           </h2>
           <p className="section-subtitle">
-            I&apos;m open to internships, learning opportunities, and collaborations —
-            feel free to reach out.
+            I&apos;m always open to discussing new software engineering roles, high-impact
+            projects, and innovative ideas.
           </p>
         </motion.div>
 
@@ -180,7 +180,7 @@ function Contact() {
                 id="contact-subject" name="subject" type="text" autoComplete="off"
                 value={values.subject} onChange={setField('subject')}
                 aria-invalid={Boolean(errors.subject)} aria-describedby={errors.subject ? 'contact-subject-error' : undefined}
-                placeholder="What would you like to talk about?"
+                placeholder="What's this about?"
               />
               {errors.subject && <span className="form-error" id="contact-subject-error">{errors.subject}</span>}
             </div>
@@ -191,7 +191,7 @@ function Contact() {
                 id="contact-message" name="message"
                 value={values.message} onChange={setField('message')}
                 aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? 'contact-message-error' : undefined}
-                placeholder="Write your message here…"
+                placeholder="Write your message…"
               />
               {errors.message && <span className="form-error" id="contact-message-error">{errors.message}</span>}
             </div>
