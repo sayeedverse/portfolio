@@ -281,6 +281,7 @@ section{padding:120px 0}
 .exp-head{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;justify-content:space-between}
 .exp-head h3{font-size:21px;line-height:1.35;color:var(--accent);max-width:560px}
 .exp-head .inst{color:var(--text);font-weight:700;font-size:16px;margin-top:6px}
+.exp-head .inst-loc{color:var(--muted);font-size:13.5px;margin-top:3px}
 .pill-status{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#A5F3FC;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3);padding:8px 13px;border-radius:999px;line-height:1.4;flex:none}
 .pill-status i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
 .exp-card .check-list{margin-top:24px}
@@ -493,6 +494,7 @@ footer{border-top:1px solid var(--line);background:rgba(13,21,40,.5);padding:38p
             <div>
               <h3>B.Tech in Computer Science and Engineering (AI &amp; ML)</h3>
               <p class="inst">Galgotias University</p>
+              <p class="inst-loc">Greater Noida, Uttar Pradesh</p>
             </div>
             <span class="pill-status">2025 — 2029</span>
           </div>
@@ -999,7 +1001,7 @@ footer{border-top:1px solid var(--line);background:rgba(13,21,40,.5);padding:38p
   var sections = ["about","experience","skills","projects","certifications","contact"];
   var navLinks = document.querySelectorAll("[data-nav]");
   function onScroll(){
-    var y = window.scrollY + 180, current = "about", bestTop = -1;
+    var y = window.scrollY + 180, current = null, bestTop = -1;
     sections.forEach(function(id){
       var el = document.getElementById(id);
       if (el && el.offsetTop <= y && el.offsetTop > bestTop) { bestTop = el.offsetTop; current = id; }
