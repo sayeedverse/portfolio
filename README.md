@@ -29,6 +29,7 @@ reach me — in one clean, fast page with an animated neural-network hero.
   AI & Emerging Technologies (AI, ML, Computer Vision), Developer Tools (Git, GitHub,
   VS Code). Plus a Coding Profile section with my GitHub and Codolio profiles.
 - **Projects** — one featured project: **VeriSight AI**.
+- **Certificates** — 14 verified certificates, led by Design Thinking (NPTEL, IIT Madras) and the AI-ML Virtual Internship (AICTE–EduSkills, Google for Developers), with the rest under "View all certificates".
 - **Contact** — Email, GitHub, LinkedIn and Codolio cards, plus a working message form.
 
 ## 🔍 Featured Project — VeriSight AI
