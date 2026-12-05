@@ -1,14 +1,25 @@
-# Sayeed Anwar — Personal Portfolio
+<div align="center">
 
-> B.Tech CSE (AI & ML) student at Galgotias University, exploring Artificial Intelligence, Machine Learning & Computer Vision.
+# Sayeed Anwar
+
+### AI & ML Student · Aspiring AI/ML Engineer
+
+B.Tech CSE (AI & ML) · Galgotias University · CGPA 8.05 / 10
+
+Exploring Artificial Intelligence, Machine Learning & Computer Vision.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-## 🌐 Live Demo
+🔗 **Live Portfolio:** https://portfolio-sayeedverse.vercel.app/
 
-**https://portfolio-sayeedverse.vercel.app/**
+</div>
+
+---
 
 ## ✨ About
 
@@ -49,12 +60,9 @@ typewriter role animation.
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Animation:** Canvas API — neural-network particle animation in the hero
-- **Icons:** Lucide
-- **Forms:** Formspree (contact form)
-- **Hosting:** Vercel
-- **Version control:** Git & GitHub
+- **Animation** — Canvas API: neural-network particle animation in the hero
+- **Icons** — Lucide
+- **Forms** — Formspree (contact form)
 
 ## 💻 Run Locally
 
@@ -72,11 +80,11 @@ npm run preview  # serve the production build locally
 
 ## 🤝 Connect with Me
 
-- 📧 **Email** — anwarsayeed519@gmail.com
-- 💻 **GitHub** — https://github.com/sayeedverse
-- 🔗 **LinkedIn** — https://www.linkedin.com/in/sayeed-anwar-569188286/
-- 🧑‍💻 **Codolio** — https://codolio.com/profile/Sayeedcodoliyo
-- 📊 **Kaggle** — https://www.kaggle.com/anwarsayeed519
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sayeedverse)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayeed-anwar-569188286/)
+[![Codolio](https://img.shields.io/badge/Codolio-22C55E?style=for-the-badge)](https://codolio.com/profile/Sayeedcodoliyo)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/anwarsayeed519)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anwarsayeed519@gmail.com)
 
 ---
 
